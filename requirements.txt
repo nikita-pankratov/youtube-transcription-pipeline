@@ -1,0 +1,5 @@
+yt-dlp
+insanely-fast-whisper
+torch
+tqdm
+
